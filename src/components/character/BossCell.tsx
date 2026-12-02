@@ -40,6 +40,7 @@ const BOSS_EN_NAMES: Record<string, string> = {
   kaling: 'Kaling',
   first_adversary: 'Adversary',
   radiant_star: 'Radiant',
+  bellona: 'Bellona',
   limbo: 'Limbo',
   baldrix: 'Baldrix',
   youpiter: 'Youpiter',
