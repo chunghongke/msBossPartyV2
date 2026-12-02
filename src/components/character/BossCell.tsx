@@ -45,7 +45,8 @@ const BOSS_EN_NAMES: Record<string, string> = {
   baldrix: 'Baldrix',
   youpiter: 'Youpiter',
   maricia: 'Maricia',
-  kain: 'Kain'
+  kain: 'Kain',
+  meilin: 'Meilin'
 };
 
 export function BossCell({

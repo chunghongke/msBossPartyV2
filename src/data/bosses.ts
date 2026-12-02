@@ -100,8 +100,12 @@ export const BOSSES: Boss[] = [
 
   // ── 賽季制 BOSS (不計入每週 12 隻上限) ──
   // 凱伊
-  { id: 'kain_normal', name: '(普)凱伊', groupKey: 'kain', maxPartySize: 1, difficulty: 'normal', allowReset: false, crystalValue: 0, erionVestiges: 0, image: './images/bosses/kain.png', isSeasonal: true, excludeFromWeeklyLimit: true, seasonBadge: 'S3'},
-  { id: 'kain_hard', name: '(困)凱伊', groupKey: 'kain', maxPartySize: 1, difficulty: 'hard', allowReset: false, crystalValue: 0, erionVestiges: 0, image: './images/bosses/kain.png', isSeasonal: true, excludeFromWeeklyLimit: true, seasonBadge: 'S3'}
+  { id: 'kain_normal', name: '(普)凱伊', groupKey: 'kain', maxPartySize: 1, difficulty: 'normal', allowReset: false, crystalValue: 0, erionVestiges: 0, image: './images/bosses/kain.png', isSeasonal: true, excludeFromWeeklyLimit: true, seasonBadge: 'S3' },
+  { id: 'kain_hard', name: '(困)凱伊', groupKey: 'kain', maxPartySize: 1, difficulty: 'hard', allowReset: false, crystalValue: 0, erionVestiges: 0, image: './images/bosses/kain.png', isSeasonal: true, excludeFromWeeklyLimit: true, seasonBadge: 'S3' },
+
+  // 梅琳
+  { id: 'meilin_normal', name: '(普)梅琳', groupKey: 'meilin', maxPartySize: 1, difficulty: 'normal', allowReset: false, crystalValue: 0, erionVestiges: 0, image: './images/bosses/meilin.png', isSeasonal: true, excludeFromWeeklyLimit: true, seasonBadge: 'S4' },
+  { id: 'meilin_hard', name: '(困)梅琳', groupKey: 'meilin', maxPartySize: 1, difficulty: 'hard', allowReset: false, crystalValue: 0, erionVestiges: 0, image: './images/bosses/meilin.png', isSeasonal: true, excludeFromWeeklyLimit: true, seasonBadge: 'S4' }
 ];
 
 export const BOSS_MAP = new Map<string, Boss>(BOSSES.map((b) => [b.id, b]));
